@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peak Pack | Men's Wellness Subscription</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Header -->
+  <header class="bg-gray-900 text-white p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Peak Pack</h1>
+    <nav class="space-x-6">
+      <a href="#boxes" class="hover:text-gray-400">Boxes</a>
+      <a href="#custom" class="hover:text-gray-400">Build Your Box</a>
+      <a href="#community" class="hover:text-gray-400">Community</a>
+      <a href="#blog" class="hover:text-gray-400">Blog</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gray-900 text-white py-20 px-6 text-center">
+    <h2 class="text-4xl font-bold mb-4">Fuel Your Body. Sharpen Your Mind.</h2>
+    <p class="mb-6 text-lg max-w-xl mx-auto">Monthly wellness delivered for men who want to reach their peak — physically and mentally.</p>
+    <div class="space-x-4">
+      <a href="#boxes" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded font-semibold">Subscribe Now</a>
+      <a href="#custom" class="bg-gray-700 hover:bg-gray-600 px-6 py-3 rounded font-semibold">Build Your Own Box</a>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-20 px-6 bg-gray-50 text-center">
+    <h3 class="text-3xl font-bold mb-10">How It Works</h3>
+    <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">1. Choose Your Box</h4>
+        <p>Select from Pre/Post Workout, Sleep & Recovery, or build your own custom box.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">2. Monthly Delivery</h4>
+        <p>Receive a curated selection of supplements and wellness tools straight to your door.</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <h4 class="font-bold text-xl mb-2">3. Optimize Daily</h4>
+        <p>Follow simple routines to boost physical performance, recovery, and mental clarity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Boxes Section -->
+  <section id="boxes" class="py-20 px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12">Our Boxes</h3>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      
+      <!-- Peak Performance Box -->
+      <div class="bg-white rounded shadow p-6 flex flex-col items-center">
+        <h4 class="font-bold text-xl mb-2">Peak Performance Box</h4>
+        <p class="mb-4">$79/month</p>
+        <ul class="text-left mb-4 list-disc pl-5">
+          <li>Pre-Workout</li>
+          <li>Creatine</li>
+          <li>Post-Workout Recovery</li>
+          <li>3-Min Mental Reset Cards</li>
+          <li>Resistance Band</li>
+        </ul>
+        <a href="#custom" class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded font-semibold mt-auto">Subscribe Now</a>
+      </div>
+
+      <!-- Rest & Recharge Box -->
+      <div class="bg-white rounded shadow p-6 flex flex-col items-center">
+        <h4 class="font-bold text-xl mb-2">Rest & Recharge Box</h4>
+        <p class="mb-4">$69/month</p>
+        <ul class="text-left mb-4 list-disc pl-5">
+          <li>Sleep Stack</li>
+          <li>Recovery Supplement</li>
+          <li>Journaling Prompts</li>
+          <li>Sleep Mask</li>
+        </ul>
+        <a href="#custom" class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded font-semibold mt-auto">Subscribe Now</a>
+      </div>
+
+      <!-- Custom Box -->
+      <div class="bg-white rounded shadow p-6 flex flex-col items-center">
+        <h4 class="font-bold text-xl mb-2">Your Peak Box</h4>
+        <p class="mb-4">$59–$99/month</p>
+        <ul class="text-left mb-4 list-disc pl-5">
+          <li>Choose 3–6 items</li>
+          <li>Supplements</li>
+          <li>Mental Wellness Tools</li>
+          <li>Lifestyle Gear</li>
+        </ul>
+        <a href="#custom" class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded font-semibold mt-auto">Build Your Box</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Custom Box Section -->
+  <section id="custom" class="py-20 px-6 bg-gray-50 text-center">
+    <h3 class="text-3xl font-bold mb-6">Build Your Own Box</h3>
+    <p class="mb-6 max-w-xl mx-auto">Pick your supplements, wellness tools, and lifestyle gear to create a personalized Peak Pack that fits your goals.</p>
+    <a href="#boxes" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded font-semibold">Start Building</a>
+  </section>
+
+  <!-- Community Section -->
+  <section id="community" class="py-20 px-6 text-center">
+    <h3 class="text-3xl font-bold mb-6">Join the Peak Pack Community</h3>
+    <p class="mb-6 max-w-xl mx-auto">Share your progress, access challenges, and get tips on boosting your physical and mental performance.</p>
+    <a href="#custom" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded font-semibold">Join Now</a>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="py-20 px-6 bg-gray-50 text-center">
+    <h3 class="text-3xl font-bold mb-6">From the Peak Blog</h3>
+    <p class="mb-6 max-w-xl mx-auto">Fitness tips, recovery hacks, and mental wellness advice for men looking to optimize their daily routine.</p>
+    <a href="#custom" class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded font-semibold">Read More</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 px-6 text-center">
+    <p class="mb-4">© 2025 Peak Pack. All Rights Reserved.</p>
+    <div class="space-x-4">
+      <a href="#" class="hover:text-gray-400">Instagram</a>
+      <a href="#" class="hover:text-gray-400">TikTok</a>
+      <a href="#" class="hover:text-gray-400">YouTube</a>
+      <a href="#" class="hover:text-gray-400">Contact</a>
+    </div>
+    <p class="mt-4 text-sm">Subscribe to our newsletter for tips, challenges, and exclusive deals.</p>
+  </footer>
+
+</body>
+</html>
